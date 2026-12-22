@@ -300,7 +300,7 @@
       "timerDuration": null,
       "teamMode": false,
       "winnerOnly": false,
-      "rulesSetup": "À la manche N, distribuez N cartes à chaque joueur (1 carte à la manche 1, jusqu'à 10 à la manche 10). Le jeu contient des cartes numérotées 1-14 en 4 couleurs, plus des cartes spéciales : Pirates, Jolly Roger, Sirènes et le Skull King.",
+      "rulesSetup": "À la manche N, distribuez N cartes à chaque joueur (1 carte à la manche 1, jusqu'à 10 à la manche 10) . Le jeu contient des cartes numérotées 1-14 en 4 couleurs, plus des cartes spéciales : Pirates, Jolly Roger, Sirènes et le Skull King.",
       "rulesTurn": "Chaque joueur annonce le nombre de plis qu'il pense remporter. Puis on joue les plis : la couleur entamée doit être suivie si possible. Les cartes noires battent toutes les couleurs. Les Pirates battent toutes les couleurs et le Jolly Roger. Les Sirènes battent le Skull King sauf si un Pirate est présent.",
       "rulesEnd": "Pari réussi (hors 0) : 20 pts par pli + bonus spéciaux. Pari de 0 réussi : 10 pts × numéro de manche + bonus. Pari raté : -10 pts par pli d'écart. Bonus : capturer le Skull King avec une Sirène (+50), Pirater la Sirène (+30). Après 10 manches, le joueur avec le plus de points gagne.",
       "rulesUrl": "rules/lib_skull_king.pdf",
